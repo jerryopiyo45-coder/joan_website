@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Little Note For You ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ffd6e7, #fff0f5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #e91e63;
+        }
+
+        p {
+            font-size: 18px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #e91e63;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c2185b;
+        }
+
+        .heart {
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+
+    <h1>Hey 😊</h1>
+
+    <p>
+        I hope your day is going well. 
+        I just wanted to check on you and remind you that someone is thinking about you.
+    </p>
+
+    <p>
+        How was your day? 😊<br>
+        And I'm curious... what did you have for lunch today? 🍲
+    </p>
+
+    <p>
+        Take care of yourself, keep smiling, and remember that your efforts matter.
+        I hope the rest of your day brings you happiness. ❤️
+    </p>
+
+    <button onclick="showMessage()">Click Me 💌</button>
+
+    <p id="reply"></p>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("reply").innerHTML =
+    "I hope you enjoyed your lunch 😊❤️";
+}
+</script>
+
+</body>
+</html>
